@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T11:59:08.519151+11:00",
+ "generated": "2026-12-06T12:05:55.793346+11:00",
  "window": {
   "from": "2026-12-06T00:00:00+11:00",
   "to": "2026-12-13T23:59:59+11:00"
@@ -74,29 +74,29 @@
   "imi": {
    "ok": true,
    "count": 13,
-   "updated": "2026-12-06T11:59:08.519151+11:00",
+   "updated": "2026-12-06T12:05:55.793346+11:00",
    "classpass": "failed: HTTP Error 403: Forbidden"
   },
   "crossover": {
    "ok": true,
    "count": 82,
-   "updated": "2026-12-06T11:59:08.519151+11:00",
+   "updated": "2026-12-06T12:05:55.793346+11:00",
    "classpass": "failed: HTTP Error 403: Forbidden"
   },
   "mn-hurstville": {
    "ok": true,
    "count": 7,
-   "updated": "2026-12-06T11:59:08.519151+11:00"
+   "updated": "2026-12-06T12:05:55.793346+11:00"
   },
   "mn-parramatta": {
    "ok": true,
    "count": 10,
-   "updated": "2026-12-06T11:59:08.519151+11:00"
+   "updated": "2026-12-06T12:05:55.793346+11:00"
   },
   "ix": {
    "ok": true,
    "count": 18,
-   "updated": "2026-12-06T11:59:08.519151+11:00"
+   "updated": "2026-12-06T12:05:55.793346+11:00"
   }
  },
  "classes": [
