@@ -46,8 +46,17 @@ jobs:
           git config user.name "timetable-bot"
           git config user.email "timetable-bot@users.noreply.github.com"
           git add docs/data.json
-          git diff --cached --quiet || git commit -m "Update timetable $(TZ=Australia/Sydney date '+%a %d %b %H:%M')"
-          git push
+          git diff --cached --quiet && exit 0
+          git commit -m "Update timetable $(TZ=Australia/Sydney date '+%a %d %b %H:%M')"
+          # Another run (or a manual edit) may have pushed while this one was scraping.
+          # Rebase onto it, keeping this run's fresher data.json, and retry.
+          for attempt in 1 2 3; do
+            git push && exit 0
+            git fetch origin main
+            git rebase -X theirs origin/main || { git checkout --theirs docs/data.json 2>/dev/null; git add docs/data.json; GIT_EDITOR=true git rebase --continue; }
+            sleep $((attempt * 5))
+          done
+          exit 1
 
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
